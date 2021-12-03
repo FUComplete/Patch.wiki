@@ -34,7 +34,19 @@ _C0 Enable Bonus DLC ( disable afterward )
 // This hooks a save prompt to delay writing the value...
 // bypassing a sanity check to prevent save corruption.
 // Turn off the cheat before loading your character.
-_L D118FCF8 00000054
-_L 20A4C0F0 07FFFBFF
+_L 0xD118FCF8 0x00000054
+_L 0x20A4C0F0 0x07FFFBFF
 ```
 Please follow the directions to avoid issues.
+
+# HUD Off Above 40 HP
+
+This makes it so that when above 40 HP the HUD will not be displayed, below 40 HP HUD will be shown.
+```
+_C0 HUD Off Above 40 HP
+_L 0xE0046167 0x0125A5A0
+_L 0xE1010029 0x308AF464
+_L 0x01200EBC 0x00000001
+_L 0xE1010028 0x208AF464
+_L 0x01200EBC 0x00000000
+```
