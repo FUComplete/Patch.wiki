@@ -28,33 +28,6 @@ First one reduces the minimaps size to 75%, second one 50%.
 
 **Note: Must be on at boot... if activated while running the game it may cause map rendering issues. Also the base icon does not adhere to the scale modifier.**
 
-# Bonus DLC 
-
-To add bonus DLC to your game:
-```
-_C0 Enable Bonus DLC (READ NOTE) (EN)
-// Enable cheat, go to Main Menu and select Options. Change
-// any option and save. Disable cheat and revert any changes
-// you made in Options menu.
-// Note:
-// This hooks a save prompt to delay writing the value...
-// bypassing a sanity check to prevent save corruption.
-// Turn off the cheat before loading your character.
-_L 0xD118FCF8 0x00000054
-_L 0x20A4C0F0 0x07FFFBFF
-_C0 Enable Bonus DLC (READ NOTE) (JP)
-// Enable cheat, go to Main Menu and select Options. Change
-// any option and save. Disable cheat and revert any changes
-// you made in Options menu.
-// Note:
-// This hooks a save prompt to delay writing the value...
-// bypassing a sanity check to prevent save corruption.
-// Turn off the cheat before loading your character.
-_L 0xD118FCF8 0x00003059
-_L 0x20A4C0F0 0x07FFFBFF
-```
-Please follow the directions to avoid issues.
-
 # HUD Off Above 40 HP
 
 This makes it so that when above 40 HP the HUD will not be displayed, below 40 HP HUD will be shown.
@@ -70,12 +43,11 @@ _L 0x01200EBC 0x00000000
 # True Raw/Ele/Status
 
 ```
-_C0 True Raw/Ele/Status (EN)
+_C0 True Raw/Ele/Status
+_L 0xE0023031 0x001AE788
 _L 0x001CA173 0x00000020
 _L 0x001CA18A 0x00000020
-_L 0x40138104 0x000B0001  
-_L 0x00000064 0x00000000
-_C0 True Raw/Ele/Status (JP)
+_L 0xE0023530 0x001AE788
 _L 0x001CABCC 0x00000020
 _L 0x001CABE5 0x00000020
 _L 0x40138104 0x000B0001  
@@ -185,44 +157,4 @@ _L 0x1024A59A 0x00000165
 _L 0x1024A59C 0x0000016D
 _L 0x1024A59E 0x00000147
 _L 0x1024A5A0 0x0000FFFF 
-```
-
-# Enable Cross-play
-
-This code allows crossplay between FUC and FU/P2G. When the code is enabled, you can play with FU/P2G players however the event quests in each section are removed from listing to avoid issues with unpatched clients.
-
-```
-_C0 Enable Cross-play
-_L 0xD01AF908 0x00003530
-_L 0x201AF904 0x4D4A4C55
-_L 0xD01AF908 0x00003031
-_L 0x201AF904 0x53554C55
-_L 0x201AE790 0x3250484D
-_L 0x201AE798 0x3250484D
-_L 0xE00B3031 0x001AF908
-_L 0x10232598 0x00000000
-_L 0x202325FC 0x00000000
-_L 0x1023261E 0x00000000
-_L 0x2023265A 0x00000000
-_L 0x802326A8 0x00030001
-_L 0x10000000 0x00000000
-_L 0x802326E2 0x00030001
-_L 0x10000000 0x00000000
-_L 0x80232722 0x00080001
-_L 0x10000000 0x00000000
-_L 0x80232776 0x00120001
-_L 0x10000000 0x00000000
-_L 0xE00B3530 0x001AF908
-_L 0x10247598 0x00000000
-_L 0x202475FC 0x00000000
-_L 0x1024761E 0x00000000
-_L 0x2024765A 0x00000000
-_L 0x802476A8 0x00030001
-_L 0x10000000 0x00000000
-_L 0x802476E2 0x00030001
-_L 0x10000000 0x00000000
-_L 0x80247722 0x00080001
-_L 0x10000000 0x00000000
-_L 0x80247776 0x00120001
-_L 0x10000000 0x00000000
 ```
